@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/from-sdk/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/from-sdk/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/from-sdk/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/installation/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/installation/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/installation/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/reference/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/recipes/edge/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/recipes/edge/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/edge/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/recipes/formats/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/recipes/formats/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/formats/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/recipes/measure/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/recipes/measure/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/measure/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/recipes/monitoring/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/recipes/monitoring/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/monitoring/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/recipes/playbook/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/recipes/playbook/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/playbook/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/recipes/quantize/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/recipes/quantize/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/quantize/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/recipes/sklearn/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/recipes/sklearn/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/sklearn/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/recipes/start/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/recipes/start/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/start/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/reference/bench/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/bench/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/bench/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/reference/compact/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/compact/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/compact/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/reference/compose/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/compose/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/compose/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/reference/edge/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/edge/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/edge/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/reference/energy/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/energy/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/energy/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/reference/export/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/export/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/export/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/reference/monitoring/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/monitoring/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/monitoring/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/reference/pickled/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/pickled/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/pickled/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/reference/protocols/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/protocols/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/protocols/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/reference/quantize/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/quantize/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/quantize/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/reference/ranking/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/ranking/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/ranking/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/reference/schemas/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/schemas/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/schemas/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/reference/serving/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/serving/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/serving/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/reference/sklearn/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/sklearn/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/sklearn/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/reference/static/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/static/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/static/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/from-sdk/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/from-sdk/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/from-sdk/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/installation/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/installation/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/installation/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/edge/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/edge/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/recipes/edge/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/formats/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/formats/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/recipes/formats/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/measure/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/measure/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/recipes/measure/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/monitoring/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/monitoring/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/recipes/monitoring/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/playbook/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/playbook/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/recipes/playbook/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/quantize/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/quantize/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/recipes/quantize/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/sklearn/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/sklearn/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/recipes/sklearn/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/start/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/recipes/start/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/recipes/start/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/bench/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/bench/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/bench/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/compact/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/compact/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/compact/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/compose/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/compose/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/compose/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/edge/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/edge/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/edge/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/energy/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/energy/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/energy/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/export/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/export/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/export/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/monitoring/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/monitoring/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/monitoring/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/pickled/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/pickled/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/pickled/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/protocols/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/protocols/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/protocols/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/quantize/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/quantize/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/quantize/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/ranking/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/ranking/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/ranking/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/schemas/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/schemas/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/schemas/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/serving/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/serving/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/serving/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/sklearn/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/sklearn/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/sklearn/"/>
+    </url>
+    <url>
+        <loc>https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/static/</loc>
+        <lastmod>2026-12-25</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://mauriciobenjamin700.github.io/tempest-modelops/en/reference/static/"/>
+        <xhtml:link rel="alternate" hreflang="pt" href="https://mauriciobenjamin700.github.io/tempest-modelops/reference/static/"/>
+    </url>
+</urlset>
