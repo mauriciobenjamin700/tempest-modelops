@@ -37,6 +37,7 @@ from itertools import takewhile
 from pathlib import Path
 from typing import TYPE_CHECKING, Any
 
+from tempest_modelops._extras import install_hint
 from tempest_modelops._sklearn_schemas import EdgeBundle as EdgeBundle
 from tempest_modelops._sklearn_schemas import EdgeStage as EdgeStage
 from tempest_modelops._sklearn_schemas import ExportVerification as ExportVerification
@@ -50,8 +51,7 @@ if TYPE_CHECKING:
 
 _EXTRA_HINT: str = (
     "Exporting scikit-learn models requires the optional "
-    "[sklearn] extra. Install with: "
-    "pip install tempest-modelops[sklearn]"
+    "[sklearn] extra. " + install_hint("tempest-modelops[sklearn]")
 )
 
 DEFAULT_OPSET: int = 15

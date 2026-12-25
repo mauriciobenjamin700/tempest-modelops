@@ -41,6 +41,8 @@ from __future__ import annotations
 
 from typing import TYPE_CHECKING, Any
 
+from tempest_modelops._extras import install_hint
+
 if TYPE_CHECKING:
     from ort_vision_sdk.compose import (
         fuse_detect_classify as fuse_detect_classify,
@@ -69,8 +71,8 @@ def __getattr__(name: str) -> Any:
         except ImportError as exc:  # pragma: no cover - guarded by extra
             raise ImportError(
                 "Graph composition requires the optional [compose] "
-                "extra (ort-vision-sdk[compose], which adds onnx). Install "
-                "with: pip install tempest-modelops[compose]",
+                "extra (ort-vision-sdk[compose], which adds onnx). "
+                + install_hint("tempest-modelops[compose]"),
             ) from exc
         return getattr(compose, name)
     raise AttributeError(f"module {__name__!r} has no attribute {name!r}")

@@ -50,7 +50,7 @@ class TestComposeIsLazy:
             "try:\n"
             "    tempest_modelops.fuse_detect_classify\n"
             "except ImportError as error:\n"
-            "    print(str(error).rsplit(' ', 1)[-1])\n"
+            "    print(str(error).split('Install with: ')[1])\n"
         )
         result = subprocess.run(
             [sys.executable, "-c", script],
@@ -61,7 +61,8 @@ class TestComposeIsLazy:
         assert result.returncode == 0, result.stderr
         assert result.stdout.splitlines() == [
             "benchmark False",
-            "tempest-modelops[compose]",
+            "pip install tempest-modelops[compose] "
+            "(tempest-fastapi-sdk[modelops-compose] brings it too)",
         ]
 
 

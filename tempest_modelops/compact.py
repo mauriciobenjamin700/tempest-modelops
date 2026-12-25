@@ -53,6 +53,8 @@ from pydantic import Field
 from tempest_common.enums import BaseStrEnum
 from tempest_common.schemas import BaseSchema
 
+from tempest_modelops._extras import install_hint
+
 if TYPE_CHECKING:
     from collections.abc import Sequence
 
@@ -60,7 +62,7 @@ if TYPE_CHECKING:
 
 _EXTRA_HINT: str = (
     "The compact model format requires numpy, shipped by the optional "
-    "[modelops] extra. Install with: pip install tempest-modelops[modelops]"
+    "[modelops] extra. " + install_hint("tempest-modelops[modelops]")
 )
 
 

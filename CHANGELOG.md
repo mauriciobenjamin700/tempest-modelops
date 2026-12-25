@@ -6,6 +6,15 @@ o [SemVer](https://semver.org/lang/pt-BR/).
 
 ## [Unreleased]
 
+### Corrigido
+
+- O `ImportError` de dependência ausente nomeia também o extra do
+  `tempest-fastapi-sdk`, para quem usa `tempest_fastapi_sdk.modelops`: depois de
+  `pip install tempest-modelops[onnx]` vem
+  `(tempest-fastapi-sdk[modelops-onnx] brings it too)`. Vale para os cinco extras
+  e para os `[local]` e `[quant]` do `tempest-agents`, que no SDK são `[genai]` e
+  `[genai-quant]` (`tests/modelops/test_missing_extra.py`).
+
 ## [0.1.0] — 2026-12-24
 
 ### Adicionado

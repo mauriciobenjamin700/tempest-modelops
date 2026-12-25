@@ -31,7 +31,8 @@ project is not FastAPI.
 
 - `EdgeManifest.sdk_version` records the `tempest-modelops` version. The field
   keeps its name because `tempest-react-sdk/tabular` reads the same file.
-- Missing-dependency messages name the extras of this package.
+- Missing-dependency messages give the command with the extra of this package
+  and, in parentheses, the SDK extra that installs the same.
 - **An export that passed may be refused.** The verification compares the graph
   with what the estimator answers for your rows, before rounding them to
   `float32`. The common case is a `HistGradientBoosting` fitted in `float64`:

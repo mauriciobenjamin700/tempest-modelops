@@ -55,6 +55,7 @@ import threading
 from collections import deque
 from typing import TYPE_CHECKING, Any
 
+from tempest_modelops._extras import install_hint
 from tempest_modelops._monitoring_schemas import DriftReport as DriftReport
 from tempest_modelops._monitoring_schemas import (
     DriftVerdictEnum as DriftVerdictEnum,
@@ -165,7 +166,7 @@ they must still compare against the ``"1"`` live traffic produces.
 
 _EXTRA_HINT: str = (
     "Model monitoring requires numpy, shipped by the optional [modelops] "
-    "extra. Install with: pip install tempest-modelops[modelops]"
+    "extra. " + install_hint("tempest-modelops[modelops]")
 )
 
 _LATENCY_WINDOW: int = 512
@@ -843,7 +844,7 @@ class PredictionMetrics:
         except ImportError as exc:
             raise ImportError(
                 "Prediction metrics require the optional [prometheus] extra. "
-                "Install with: pip install tempest-modelops[prometheus]",
+                + install_hint("tempest-modelops[prometheus]"),
             ) from exc
 
         self.namespace = namespace

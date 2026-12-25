@@ -24,7 +24,7 @@ Python 3.12 or newer. The base is `pydantic`, `tempest-common` and
 
 The package imports with no extra at all: each heavy dependency is resolved
 inside the function that needs it, and its absence raises an `ImportError`
-with the install command.
+with the install command and the equivalent `tempest-fastapi-sdk` extra.
 
 `analyze_torch`, `benchmark_torch`, `export_torch_to_onnx` and
 `optimize_hf_onnx` use the `torch` your project already has.

@@ -23,6 +23,7 @@ from collections.abc import Iterator
 from pathlib import Path
 from typing import TYPE_CHECKING, Any
 
+from tempest_modelops._extras import install_hint
 from tempest_modelops._fs import size_mb
 from tempest_modelops.schemas import (
     ModelFormatEnum,
@@ -53,8 +54,7 @@ def _require_onnx() -> Any:
     except ImportError as exc:
         raise ImportError(
             "ONNX analysis requires the optional [onnx] extra "
-            "(onnx + onnxruntime). Install with: "
-            "pip install tempest-modelops[onnx]",
+            "(onnx + onnxruntime). " + install_hint("tempest-modelops[onnx]"),
         ) from exc
     return onnx
 
@@ -73,8 +73,7 @@ def _require_onnxruntime() -> Any:
     except ImportError as exc:
         raise ImportError(
             "ONNX Runtime support requires the optional [onnx] "
-            "extra. Install with: "
-            "pip install tempest-modelops[onnx]",
+            "extra. " + install_hint("tempest-modelops[onnx]"),
         ) from exc
     return onnxruntime
 
@@ -120,8 +119,8 @@ def _require_torch() -> Any:
     except ImportError as exc:
         raise ImportError(
             "Torch model analysis requires torch. Install it directly or "
-            "through the [local] extra of tempest-agents: "
-            "pip install tempest-agents[local]",
+            "through the [local] extra of tempest-agents. "
+            + install_hint("tempest-agents[local]"),
         ) from exc
     return torch
 

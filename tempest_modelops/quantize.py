@@ -49,6 +49,7 @@ from collections.abc import Iterable, Mapping, Sequence
 from pathlib import Path
 from typing import Any
 
+from tempest_modelops._extras import install_hint
 from tempest_modelops._fs import size_mb, size_ratio
 from tempest_modelops._quantize_export import (
     _CONFIG_HEAD_KEYS as _CONFIG_HEAD_KEYS,
@@ -127,8 +128,7 @@ def _require_onnx_quantization() -> Any:
     except ImportError as exc:
         raise ImportError(
             "ONNX quantization requires the optional [onnx] extra "
-            "(onnx + onnxruntime). Install with: "
-            "pip install tempest-modelops[onnx]",
+            "(onnx + onnxruntime). " + install_hint("tempest-modelops[onnx]"),
         ) from exc
     return quantization
 
@@ -152,8 +152,8 @@ def _require_ort_transformers() -> Any:
     except ImportError as exc:
         raise ImportError(
             "transformers graph optimization requires the optional "
-            "[onnx] extra (onnx + onnxruntime). Install with: "
-            "pip install tempest-modelops[onnx]",
+            "[onnx] extra (onnx + onnxruntime). "
+            + install_hint("tempest-modelops[onnx]"),
         ) from exc
     return optimizer
 
@@ -796,7 +796,7 @@ def _require_transformers() -> tuple[Any, Any]:
         raise ImportError(
             "bitsandbytes quantization requires torch, transformers and "
             "bitsandbytes, the [local] and [quant] extras of tempest-agents. "
-            "Install with: pip install tempest-agents[local,quant]",
+            + install_hint("tempest-agents[local,quant]"),
         ) from exc
     return torch, transformers
 

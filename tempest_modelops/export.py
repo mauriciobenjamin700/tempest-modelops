@@ -21,6 +21,7 @@ from __future__ import annotations
 from pathlib import Path
 from typing import TYPE_CHECKING, Any
 
+from tempest_modelops._extras import install_hint
 from tempest_modelops._fs import size_mb, size_ratio
 from tempest_modelops.schemas import (
     ExportResult,
@@ -104,8 +105,7 @@ def _require_ort_converter() -> Any:
     except ImportError as exc:
         raise ImportError(
             "ORT conversion requires the optional [onnx] extra "
-            "(onnx + onnxruntime). Install with: "
-            "pip install tempest-modelops[onnx]",
+            "(onnx + onnxruntime). " + install_hint("tempest-modelops[onnx]"),
         ) from exc
     return converter
 

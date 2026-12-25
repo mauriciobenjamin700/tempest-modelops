@@ -56,6 +56,7 @@ from typing import TYPE_CHECKING, Any, BinaryIO
 from pydantic import ConfigDict, Field
 from tempest_common.schemas import BaseSchema
 
+from tempest_modelops._extras import install_hint
 from tempest_modelops.edge import (
     ArtifactSource,
     EdgePackage,
@@ -355,7 +356,7 @@ def load_sklearn_artifact(
     except ImportError as exc:  # pragma: no cover - joblib ships with sklearn
         raise ImportError(
             "reading a .pkl needs joblib, which ships with scikit-learn. "
-            "Install with: pip install tempest-modelops[sklearn]",
+            + install_hint("tempest-modelops[sklearn]"),
         ) from exc
 
     with source.open("rb") as handle:
