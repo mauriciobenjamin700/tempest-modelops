@@ -1395,7 +1395,7 @@
 </table>
 <p>The package imports with no extra at all: each heavy dependency is resolved
 inside the function that needs it, and its absence raises an <code>ImportError</code>
-with the install command.</p>
+with the install command and the equivalent <code>tempest-fastapi-sdk</code> extra.</p>
 <p><code>analyze_torch</code>, <code>benchmark_torch</code>, <code>export_torch_to_onnx</code> and
 <code>optimize_hf_onnx</code> use the <code>torch</code> your project already has.
 <code>export_torch_to_onnx</code> also needs <code>onnxscript</code>, which torch's exporter uses and

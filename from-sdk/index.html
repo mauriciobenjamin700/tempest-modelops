@@ -1399,7 +1399,8 @@ projeto não é FastAPI.</p>
 <ul>
 <li><code>EdgeManifest.sdk_version</code> grava a versão do <code>tempest-modelops</code>. O nome do
   campo é o mesmo, porque o <code>tempest-react-sdk/tabular</code> lê o mesmo arquivo.</li>
-<li>As mensagens de dependência ausente apontam os extras deste pacote.</li>
+<li>As mensagens de dependência ausente trazem o comando com o extra deste pacote
+  e, entre parênteses, o do SDK que instala o mesmo.</li>
 <li><strong>Um export que passava pode ser recusado.</strong> A verificação compara o grafo com
   o que o estimador responde para as suas linhas, antes de arredondá-las para
   <code>float32</code>. O caso comum é o <code>HistGradientBoosting</code> treinado em <code>float64</code>:

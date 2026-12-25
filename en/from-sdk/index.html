@@ -1401,7 +1401,8 @@ project is not FastAPI.</p>
 <ul>
 <li><code>EdgeManifest.sdk_version</code> records the <code>tempest-modelops</code> version. The field
   keeps its name because <code>tempest-react-sdk/tabular</code> reads the same file.</li>
-<li>Missing-dependency messages name the extras of this package.</li>
+<li>Missing-dependency messages give the command with the extra of this package
+  and, in parentheses, the SDK extra that installs the same.</li>
 <li><strong>An export that passed may be refused.</strong> The verification compares the graph
   with what the estimator answers for your rows, before rounding them to
   <code>float32</code>. The common case is a <code>HistGradientBoosting</code> fitted in <code>float64</code>:
