@@ -333,7 +333,7 @@ def __getattr__(name: str) -> Any:
     raise AttributeError(f"module {__name__!r} has no attribute {name!r}")
 
 
-__version__: str = "0.1.0"
+__version__: str = "0.1.1"
 
 __all__: list[str] = [
     "BASELINE_FILENAME",
