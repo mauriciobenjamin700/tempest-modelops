@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import gc
 from pathlib import Path
 
 import pytest
@@ -50,6 +51,40 @@ class TestBenchmark:
         assert profile.name == "counter"
         assert profile.runtime.n_warmup == 3
         assert profile.runtime.n_repetitions == 5
+
+    @pytest.mark.filterwarnings("error")
+    @pytest.mark.parametrize("n_warmup", [0, 2])
+    @pytest.mark.parametrize("wrapped", [False, True])
+    def test_refuses_an_async_callable(self, n_warmup: int, wrapped: bool) -> None:
+        """A coroutine is created, never awaited, and looks almost free."""
+        ran: list[int] = []
+
+        async def work() -> None:
+            ran.append(1)
+
+        class Sampler(NullPowerSampler):
+            """Counts starts and stops."""
+
+            running: int = 0
+
+            def start(self) -> None:
+                self.running += 1
+
+            def stop(self) -> None:
+                self.running -= 1
+
+        sampler = Sampler()
+        with pytest.raises(TypeError, match="synchronous"):
+            benchmark(
+                (lambda: work()) if wrapped else work,
+                n_warmup=n_warmup,
+                n_repetitions=2,
+                power_sampler=sampler,
+                cpu_energy_sampler=sampler,
+            )
+        gc.collect()
+        assert ran == []
+        assert sampler.running == 0
 
     def test_rejects_zero_repetitions(self) -> None:
         with pytest.raises(ValueError, match="at least 1"):

@@ -92,6 +92,11 @@ print(profile.runtime.latency_ms_p99)
     Everything inside it is measured as part of the model. Load the image
     in there and you are timing the disk too.
 
+!!! warning "Synchronous functions only"
+    `benchmark()` awaits no coroutine: an async function raises `TypeError`. To measure
+    one together with the cost of the event loop, pass a function that calls
+    `asyncio.run()`.
+
 For PyTorch there is a typed shortcut that switches the module to `eval()`,
 runs under `torch.no_grad()` and — on CUDA — brackets every timer with
 `torch.cuda.synchronize()`:
