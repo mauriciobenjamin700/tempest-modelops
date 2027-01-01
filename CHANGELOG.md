@@ -6,6 +6,8 @@ o [SemVer](https://semver.org/lang/pt-BR/).
 
 ## [Unreleased]
 
+## [0.1.2] — 2027-01-01
+
 ### Corrigido
 
 - `benchmark()` levanta `TypeError` quando a função medida é async (#2). Antes, ele
