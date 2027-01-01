@@ -1536,6 +1536,11 @@ closure escrito à mão produzem o mesmo <code>BenchmarkProfile</code>:</p>
 <p>Tudo que acontece dentro dele é medido como parte do modelo. Se você
 carregar a imagem ali dentro, está cronometrando o disco também.</p>
 </div>
+<div class="admonition warning">
+<p class="admonition-title">Só função síncrona</p>
+<p><code>benchmark()</code> não espera corrotina: função async levanta <code>TypeError</code>. Para medir uma
+junto com o custo do event loop, passe uma função que chame <code>asyncio.run()</code>.</p>
+</div>
 <p>Para PyTorch existe o atalho tipado, que já coloca o módulo em <code>eval()</code>,
 roda sob <code>torch.no_grad()</code> e — em CUDA — envolve cada timer em
 <code>torch.cuda.synchronize()</code>:</p>

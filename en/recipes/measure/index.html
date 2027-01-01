@@ -1537,6 +1537,12 @@ hand-written closure all produce the same <code>BenchmarkProfile</code>:</p>
 <p>Everything inside it is measured as part of the model. Load the image
 in there and you are timing the disk too.</p>
 </div>
+<div class="admonition warning">
+<p class="admonition-title">Synchronous functions only</p>
+<p><code>benchmark()</code> awaits no coroutine: an async function raises <code>TypeError</code>. To measure
+one together with the cost of the event loop, pass a function that calls
+<code>asyncio.run()</code>.</p>
+</div>
 <p>For PyTorch there is a typed shortcut that switches the module to <code>eval()</code>,
 runs under <code>torch.no_grad()</code> and — on CUDA — brackets every timer with
 <code>torch.cuda.synchronize()</code>:</p>
