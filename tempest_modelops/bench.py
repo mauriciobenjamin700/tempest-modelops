@@ -21,6 +21,7 @@ a number you cannot:
 
 from __future__ import annotations
 
+import inspect
 import statistics
 import time
 from collections.abc import Callable, Mapping, Sequence
@@ -135,9 +136,9 @@ def benchmark(
     """Time a callable and report latency, memory and energy.
 
     Args:
-        call (Callable[[], Any]): Zero-argument callable performing exactly
-            one unit of work. Build the inputs *outside* it — anything done
-            inside is measured as part of the model.
+        call (Callable[[], Any]): Zero-argument **synchronous** callable
+            performing exactly one unit of work. Build the inputs *outside*
+            it — anything done inside is measured as part of the model.
         name (str): Display name for the profile.
         n_warmup (int): Calls to run and discard before timing.
         n_repetitions (int): Timed calls. Must be at least 1.
@@ -170,6 +171,8 @@ def benchmark(
 
     Raises:
         ValueError: When ``n_repetitions`` is below 1.
+        TypeError: When ``call`` returns an awaitable. Nothing here awaits
+            it, so the time would be that of creating a coroutine.
 
     Example:
 
@@ -201,7 +204,7 @@ def benchmark(
     rss_before = _rss_mb(process)
 
     for _ in range(max(n_warmup, 0)):
-        call()
+        _refuse_awaitable(call())
     if sync is not None:
         sync()
     if process is not None:
@@ -214,10 +217,15 @@ def benchmark(
         if sync is not None:
             sync()
         started = time.perf_counter()
-        call()
+        result = call()
         if sync is not None:
             sync()
         latency_ms = (time.perf_counter() - started) * 1000.0
+        if inspect.isawaitable(result):
+            cpu_sampler.stop()
+            gpu_sampler.stop()
+            _refuse_awaitable(result)
+        del result
         samples.append(
             RuntimeSample(
                 index=index,
@@ -250,6 +258,27 @@ def benchmark(
         runtime=aggregate,
         static=static,
         samples=samples if keep_samples else [],
+    )
+
+
+def _refuse_awaitable(result: Any) -> None:
+    """Refuse the result of an async callable.
+
+    Args:
+        result (Any): What one call returned.
+
+    Raises:
+        TypeError: When ``result`` is awaitable. A coroutine is closed first,
+            so Python does not warn that it was never awaited.
+    """
+    if not inspect.isawaitable(result):
+        return
+    if inspect.iscoroutine(result):
+        result.close()
+    raise TypeError(
+        "benchmark() times synchronous callables and awaits nothing, so an async "
+        "one would be reported as almost free. To include the cost of an event "
+        "loop, pass a function that calls asyncio.run()."
     )
 
 

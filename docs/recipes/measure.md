@@ -93,6 +93,10 @@ print(profile.runtime.latency_ms_p99)
     Tudo que acontece dentro dele é medido como parte do modelo. Se você
     carregar a imagem ali dentro, está cronometrando o disco também.
 
+!!! warning "Só função síncrona"
+    `benchmark()` não espera corrotina: função async levanta `TypeError`. Para medir uma
+    junto com o custo do event loop, passe uma função que chame `asyncio.run()`.
+
 Para PyTorch existe o atalho tipado, que já coloca o módulo em `eval()`,
 roda sob `torch.no_grad()` e — em CUDA — envolve cada timer em
 `torch.cuda.synchronize()`:

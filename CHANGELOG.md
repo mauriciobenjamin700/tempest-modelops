@@ -6,6 +6,12 @@ o [SemVer](https://semver.org/lang/pt-BR/).
 
 ## [Unreleased]
 
+### Corrigido
+
+- `benchmark()` levanta `TypeError` quando a função medida é async (#2). Antes, ele
+  criava a corrotina, não a esperava e relatava um tempo quase zero: uma de 50 ms saiu
+  com mediana de 0,006 ms (`tests/modelops/test_bench.py`).
+
 ## [0.1.1] — 2026-12-25
 
 ### Corrigido
